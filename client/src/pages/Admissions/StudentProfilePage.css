@@ -1,0 +1,396 @@
+.profile-header {
+  margin-bottom: 40px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #2563EB;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #1E3A8A;
+  transform: translateX(-4px);
+}
+
+.profile-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.profile-header p {
+  font-size: 16px;
+  color: #64748B;
+  margin: 0;
+}
+
+/* Profile Grid */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+/* Profile Card */
+.profile-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #E2E8F0;
+}
+
+.profile-card h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 20px 0;
+}
+
+/* Info Group */
+.info-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #F8FAFC;
+  border-radius: 8px;
+}
+
+.info-label {
+  font-size: 12px;
+  color: #64748B;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.info-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+/* Status Display */
+.status-display {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #F8FAFC;
+  border-radius: 8px;
+}
+
+.status-label {
+  font-size: 12px;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.interested {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+.status-badge.not-interested {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.status-badge.follow-up {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.status-badge.not-answered {
+  background: #F3E8FF;
+  color: #6B21A8;
+}
+
+.payment-badge {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payment-badge.pending {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.payment-badge.completed {
+  background: #DCFCE7;
+  color: #166534;
+}
+
+/* Payment Info */
+.payment-info {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.payment-item {
+  flex: 1;
+  padding: 16px;
+  background: linear-gradient(135deg, #F0F4FF 0%, #EFF6FF 100%);
+  border-radius: 8px;
+  border: 1px solid #DBEAFE;
+}
+
+.payment-label {
+  font-size: 12px;
+  color: #64748B;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.payment-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563EB;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.action-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn.primary {
+  background: linear-gradient(135deg, #2563EB 0%, #1E3A8A 100%);
+  color: white;
+}
+
+.action-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.action-btn.secondary {
+  background: #F8FAFC;
+  color: #0F172A;
+  border: 1px solid #E2E8F0;
+}
+
+.action-btn.secondary:hover {
+  background: #EFF6FF;
+  border-color: #2563EB;
+}
+
+/* Form Card */
+.form-card {
+  margin-bottom: 32px;
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563EB 0%, #1E3A8A 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Notes List */
+.notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.note-item {
+  padding: 16px;
+  background: #F8FAFC;
+  border-radius: 8px;
+  border-left: 4px solid #2563EB;
+}
+
+.note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.note-date {
+  font-size: 12px;
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+.note-author {
+  font-size: 12px;
+  color: #64748B;
+  font-weight: 500;
+}
+
+.note-text {
+  font-size: 14px;
+  color: #0F172A;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Payment History */
+.payment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payment-item-history {
+  padding: 16px;
+  background: #F8FAFC;
+  border-radius: 8px;
+  border-left: 4px solid #22C55E;
+}
+
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.payment-date {
+  font-size: 12px;
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+.payment-amount {
+  font-size: 16px;
+  font-weight: 700;
+  color: #22C55E;
+}
+
+.payment-type {
+  font-size: 12px;
+  color: #64748B;
+  margin: 0;
+  font-weight: 500;
+}
+
+.empty-message {
+  text-align: center;
+  color: #94A3B8;
+  padding: 24px;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-header h1 {
+    font-size: 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-info {
+    flex-direction: column;
+  }
+
+  .action-buttons {
+    flex-direction: row;
+  }
+}
